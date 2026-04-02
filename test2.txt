@@ -1,13 +1,1 @@
- Volume in drive C is Windows-SSD
- Volume Serial Number is A0B2-BEF4
-
- Directory of C:\Users\guwth\Desktop\MyFolder
-
-03-04-2026  01:56    <DIR>          .
-03-04-2026  00:29    <DIR>          ..
-03-04-2026  01:56    <DIR>          .git
-03-04-2026  01:24                 0 index.html
-03-04-2026  01:17                14 test1.txt
-03-04-2026  01:56                 0 test2.txt
-               3 File(s)             14 bytes
-               3 Dir(s)  81,791,188,992 bytes free
+change 1
